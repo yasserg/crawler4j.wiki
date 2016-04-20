@@ -1,3 +1,4 @@
+[Prev](https://github.com/yasserg/crawler4j/wiki/)
 # Quickstart
 You need to create a crawler class that extends WebCrawler. This class decides which URLs should be crawled and handles the downloaded page. The following is a sample implementation:
 
@@ -82,3 +83,5 @@ You should also implement a controller class which specifies the seeds of the cr
             controller.start(MyCrawler.class, numberOfCrawlers);
         }
     }
+***
+[Prev](https://github.com/yasserg/crawler4j/wiki/)
